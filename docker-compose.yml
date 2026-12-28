@@ -1,0 +1,11 @@
+services:
+  agent-trace-mcp:
+    build: .
+    stdin_open: true
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ./fixtures/sample-workspace:/workspace:ro
+      - ./traces:/app/traces
+    command: ["serve", "--root", "/workspace", "--trace", "/app/traces/mcp-session.jsonl"]

@@ -1,0 +1,32 @@
+{
+  "name": "agent-trace-mcp",
+  "version": "0.1.0",
+  "description": "Spec-compliant TypeScript MCP server and budgeted tool-calling agent with path/secret guardrails and JSONL trace observability.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Chask95",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "agent-trace-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "serve": "node dist/index.js serve",
+    "demo": "node dist/index.js triage --root fixtures/sample-workspace --goal \"Diagnose checkout 500 errors in logs/service.log\" --demo-guardrail"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^5.1.2"
+  }
+}

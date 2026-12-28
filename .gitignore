@@ -1,0 +1,47 @@
+node_modules/
+dist/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Generated traces & reports
+traces/
+*.jsonl
+*.trace.html
+
+# OS / Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Security & Hygiene Guardrails
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+client_secret*.json
+service-account*.json
+__pycache__/
+*.py[cod]
+Thumbs.db
+desktop.ini
+
+# Security & local environment hygiene
+*.local.*
+config.local.*
+settings.local.*
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.venv/
+venv/
+.gemini/
+.agy/

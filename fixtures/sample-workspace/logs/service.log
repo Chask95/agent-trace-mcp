@@ -1,0 +1,9 @@
+2026-12-20T14:00:01Z INFO service=checkout-api started listening on :3000
+2026-12-20T14:01:12Z INFO req_1001 order_8841 POST /checkout status=200 latency_ms=142
+2026-12-20T14:02:05Z WARN req_1002 order_8842 upstream slow response latency_ms=4820
+2026-12-20T14:02:18Z ERROR req_1003 order_8843 POST /checkout status=500 TimeoutError in chargeCard
+2026-12-20T14:02:21Z ERROR req_1004 order_8844 POST /checkout status=500 TimeoutError in chargeCard
+2026-12-20T14:02:24Z ERROR req_1005 order_8845 POST /checkout status=500 TimeoutError in chargeCard
+2026-12-20T14:02:30Z WARN req_1006 order_8846 retry triggered without idempotency key
+2026-12-20T14:02:35Z ERROR req_1007 order_8847 POST /checkout status=500 TimeoutError in chargeCard
+2026-12-20T14:03:00Z INFO req_1008 order_8848 POST /checkout status=200 latency_ms=165
